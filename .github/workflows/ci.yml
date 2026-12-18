@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - name: Example run
+        run: |
+          catalogclean train examples/reference_catalog.csv --model model.json
+          catalogclean extract examples/marketplace_titles.csv --model model.json \
+            --schema examples/schema.json --gold examples/labels.csv --out out
+          cat out/summary.md
