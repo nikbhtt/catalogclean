@@ -1,0 +1,9 @@
+{
+  "default": ["brand"],
+  "required": {
+    "Apparel": ["brand", "colour", "size", "material"],
+    "Footwear": ["brand", "colour", "size"],
+    "Kitchen": ["brand", "size", "material"],
+    "Electronics": ["brand", "colour"]
+  }
+}

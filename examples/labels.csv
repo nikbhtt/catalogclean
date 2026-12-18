@@ -1,0 +1,301 @@
+id,brand,category,size,pack,colour,material
+SKU-1000,Tamarind Home,Kitchen,350 ml,1,Black,Glass
+SKU-1001,Voltix,Electronics,256 GB,1,,
+SKU-1002,Stridewell,Footwear,UK 7,1,Grey,Leather
+SKU-1003,Kestrel,Apparel,L,1,White,Cotton
+SKU-1004,Quillo,Footwear,UK 7,1,Beige,Mesh
+SKU-1005,Aurelia,Apparel,S,6,Green,Cotton
+SKU-1006,Copperleaf,Kitchen,750 ml,1,Red,Glass
+SKU-1007,Hearthware,Kitchen,1000 ml,1,Red,Glass
+SKU-1008,Zentro,Electronics,,6,Green,Silicone
+SKU-1009,Brightloom,Apparel,M,4,Black,Polyester
+SKU-1010,Peakline,Footwear,UK 6,1,Blue,Mesh
+SKU-1011,Voltix,Electronics,128 GB,1,Grey,
+SKU-1012,Voltix,Electronics,,1,,Plastic
+SKU-1013,Aurelia,Apparel,XL,1,Green,Linen
+SKU-1014,Tamarind Home,Kitchen,750 ml,3,Red,Stainless Steel
+SKU-1015,Voltix,Electronics,32 GB,1,Pink,
+SKU-1016,Stridewell,Footwear,UK 10,1,Grey,Mesh
+SKU-1017,Tamarind Home,Kitchen,350 ml,1,Beige,Stainless Steel
+SKU-1018,Aurelia,Apparel,S,3,Grey,Polyester
+SKU-1019,Stridewell,Footwear,UK 7,4,Blue,Leather
+SKU-1020,Voltix,Electronics,,1,Navy,Silicone
+SKU-1021,Aurelia,Apparel,XL,1,Red,Polyester
+SKU-1022,Peakline,Footwear,UK 11,1,White,Mesh
+SKU-1023,Aurelia,Apparel,XL,1,Red,Cotton
+SKU-1024,Zentro,Electronics,,1,Red,Plastic
+SKU-1025,Brightloom,Apparel,L,1,Green,Cotton
+SKU-1026,Peakline,Footwear,UK 7,3,Red,Mesh
+SKU-1027,Stridewell,Footwear,UK 10,4,Pink,Mesh
+SKU-1028,Kestrel,Apparel,36W x 34L,1,Red,Denim
+SKU-1029,Quillo,Kitchen,750 ml,4,Navy,Stainless Steel
+SKU-1030,Voltix,Electronics,,1,Green,Plastic
+SKU-1031,Brightloom,Apparel,L,1,Beige,Linen
+SKU-1032,Quillo,Kitchen,350 ml,1,Beige,Stainless Steel
+SKU-1033,Peakline,Footwear,UK 7,1,Black,Mesh
+SKU-1034,Aurelia,Apparel,S,1,Grey,Polyester
+SKU-1035,Hearthware,Kitchen,1000 ml,3,,Ceramic
+SKU-1036,Quillo,Apparel,XXL,1,Green,Cotton
+SKU-1037,Peakline,Footwear,UK 10,1,Black,Mesh
+SKU-1038,Kestrel,Apparel,M,2,Black,Cotton
+SKU-1039,Zentro,Electronics,256 GB,1,,
+SKU-1040,Zentro,Electronics,256 GB,3,Grey,
+SKU-1041,Tamarind Home,Kitchen,750 ml,1,Green,Stainless Steel
+SKU-1042,Copperleaf,Kitchen,1000 ml,1,Navy,Stainless Steel
+SKU-1043,Hearthware,Kitchen,1000 ml,6,Black,Stainless Steel
+SKU-1044,Stridewell,Footwear,UK 9,1,Black,Leather
+SKU-1045,Hearthware,Kitchen,350 ml,4,Pink,Stainless Steel
+SKU-1046,Peakline,Footwear,UK 8,3,Blue,Leather
+SKU-1047,Dravik,Kitchen,750 ml,2,Beige,Ceramic
+SKU-1048,Kestrel,Apparel,L,2,Pink,Polyester
+SKU-1049,Kestrel,Apparel,S,1,Green,Linen
+SKU-1050,Voltix,Electronics,256 GB,3,Green,
+SKU-1051,Copperleaf,Kitchen,1000 ml,1,Green,Glass
+SKU-1052,Zentro,Electronics,,1,Green,Silicone
+SKU-1053,Kestrel,Apparel,XL,2,Blue,Linen
+SKU-1054,Dravik,Electronics,,1,Red,Plastic
+SKU-1055,Hearthware,Kitchen,750 ml,1,Green,Ceramic
+SKU-1056,Peakline,Footwear,UK 6,6,Blue,Mesh
+SKU-1057,Brightloom,Apparel,XXL,1,Grey,Linen
+SKU-1058,Stridewell,Footwear,UK 11,1,Blue,Mesh
+SKU-1059,Peakline,Footwear,UK 10,1,Grey,Leather
+SKU-1060,Hearthware,Kitchen,1000 ml,1,Beige,Stainless Steel
+SKU-1061,Stridewell,Footwear,UK 7,1,White,Mesh
+SKU-1062,Stridewell,Footwear,UK 9,1,Navy,Mesh
+SKU-1063,Tamarind Home,Kitchen,500 ml,1,Grey,Stainless Steel
+SKU-1064,Brightloom,Apparel,28W x 34L,1,Green,Denim
+SKU-1065,Copperleaf,Kitchen,1000 ml,6,Black,Stainless Steel
+SKU-1066,Zentro,Electronics,,1,White,Silicone
+SKU-1067,Aurelia,Apparel,XXL,1,Beige,Linen
+SKU-1068,Mavora,Electronics,,1,Green,Silicone
+SKU-1069,Peakline,Footwear,UK 9,1,Pink,Mesh
+SKU-1070,Stridewell,Footwear,UK 10,3,Pink,Leather
+SKU-1071,Copperleaf,Kitchen,500 ml,1,Blue,Ceramic
+SKU-1072,Stridewell,Footwear,UK 11,1,Black,Leather
+SKU-1073,Voltix,Electronics,,1,Red,Plastic
+SKU-1074,Voltix,Electronics,256 GB,1,Grey,
+SKU-1075,Stridewell,Footwear,UK 8,1,Red,Mesh
+SKU-1076,Voltix,Electronics,,1,Grey,Silicone
+SKU-1077,Zentro,Electronics,256 GB,1,Red,
+SKU-1078,Tamarind Home,Kitchen,1000 ml,1,Beige,Stainless Steel
+SKU-1079,Stridewell,Footwear,UK 10,1,Beige,Mesh
+SKU-1080,Peakline,Footwear,UK 11,1,Green,Mesh
+SKU-1081,Kestrel,Apparel,34W x 32L,1,Black,Denim
+SKU-1082,Hearthware,Kitchen,750 ml,1,Grey,Ceramic
+SKU-1083,Mavora,Electronics,,2,Black,Silicone
+SKU-1084,Tamarind Home,Kitchen,350 ml,3,Beige,Ceramic
+SKU-1085,Stridewell,Footwear,UK 6,1,Red,Mesh
+SKU-1086,Peakline,Footwear,UK 9,1,Black,Mesh
+SKU-1087,Stridewell,Footwear,UK 9,1,Navy,Mesh
+SKU-1088,Voltix,Electronics,256 GB,1,Grey,
+SKU-1089,Aurelia,Apparel,L,1,Grey,Cotton
+SKU-1090,Stridewell,Footwear,UK 9,1,Black,Leather
+SKU-1091,Kestrel,Apparel,30W x 34L,1,,Denim
+SKU-1092,Stridewell,Footwear,UK 7,4,Green,Mesh
+SKU-1093,Tamarind Home,Kitchen,1000 ml,1,,Stainless Steel
+SKU-1094,Hearthware,Kitchen,500 ml,1,,Stainless Steel
+SKU-1095,Stridewell,Footwear,UK 9,1,Navy,Mesh
+SKU-1096,Zentro,Electronics,,1,,Plastic
+SKU-1097,Aurelia,Apparel,M,6,Beige,Cotton
+SKU-1098,Kestrel,Apparel,M,2,Grey,Polyester
+SKU-1099,Stridewell,Footwear,UK 10,1,,Leather
+SKU-1100,Hearthware,Kitchen,350 ml,2,Blue,Stainless Steel
+SKU-1101,Copperleaf,Kitchen,1000 ml,2,Black,Glass
+SKU-1102,Kestrel,Apparel,L,1,Pink,Cotton
+SKU-1103,Zentro,Electronics,,1,Pink,Silicone
+SKU-1104,Stridewell,Footwear,UK 8,1,Black,Mesh
+SKU-1105,Kestrel,Apparel,L,1,Pink,Linen
+SKU-1106,Quillo,Footwear,UK 11,1,Beige,Leather
+SKU-1107,Kestrel,Apparel,S,1,Black,Linen
+SKU-1108,Voltix,Electronics,64 GB,4,Black,
+SKU-1109,Zentro,Electronics,,1,Red,Plastic
+SKU-1110,Tamarind Home,Kitchen,1000 ml,1,Navy,Stainless Steel
+SKU-1111,Kestrel,Apparel,XXL,1,Black,Polyester
+SKU-1112,Aurelia,Apparel,XXL,1,Grey,Cotton
+SKU-1113,Tamarind Home,Kitchen,350 ml,1,Beige,Glass
+SKU-1114,Tamarind Home,Kitchen,1000 ml,1,Green,Stainless Steel
+SKU-1115,Mavora,Footwear,UK 11,1,Blue,Mesh
+SKU-1116,Copperleaf,Kitchen,750 ml,1,Grey,Ceramic
+SKU-1117,Brightloom,Apparel,L,1,Pink,Cotton
+SKU-1118,Copperleaf,Kitchen,1000 ml,1,Black,Ceramic
+SKU-1119,Stridewell,Footwear,UK 9,2,Grey,Mesh
+SKU-1120,Brightloom,Apparel,34W x 30L,1,Green,Denim
+SKU-1121,Peakline,Footwear,UK 9,1,Navy,Mesh
+SKU-1122,Voltix,Electronics,256 GB,3,Black,
+SKU-1123,Peakline,Footwear,UK 6,1,Red,Mesh
+SKU-1124,Hearthware,Kitchen,500 ml,1,Grey,Stainless Steel
+SKU-1125,Copperleaf,Kitchen,750 ml,1,Beige,Stainless Steel
+SKU-1126,Zentro,Electronics,256 GB,1,Pink,
+SKU-1127,Hearthware,Kitchen,1000 ml,1,Green,Ceramic
+SKU-1128,Voltix,Electronics,128 GB,1,Green,
+SKU-1129,Stridewell,Footwear,UK 9,6,,Mesh
+SKU-1130,Copperleaf,Kitchen,350 ml,1,,Stainless Steel
+SKU-1131,Voltix,Electronics,,1,Green,Plastic
+SKU-1132,Copperleaf,Kitchen,350 ml,4,White,Stainless Steel
+SKU-1133,Brightloom,Apparel,M,1,Beige,Linen
+SKU-1134,Stridewell,Footwear,UK 6,1,,Leather
+SKU-1135,Zentro,Electronics,64 GB,6,Grey,
+SKU-1136,Copperleaf,Kitchen,750 ml,1,Black,Stainless Steel
+SKU-1137,Tamarind Home,Kitchen,1000 ml,1,Green,Stainless Steel
+SKU-1138,Peakline,Footwear,UK 6,3,White,Mesh
+SKU-1139,Voltix,Electronics,256 GB,3,White,
+SKU-1140,Zentro,Electronics,128 GB,4,Grey,
+SKU-1141,Stridewell,Footwear,UK 7,1,White,Leather
+SKU-1142,Mavora,Footwear,UK 10,4,Navy,Mesh
+SKU-1143,Stridewell,Footwear,UK 9,2,,Mesh
+SKU-1144,Zentro,Electronics,,1,White,Silicone
+SKU-1145,Voltix,Electronics,128 GB,1,Beige,
+SKU-1146,Dravik,Footwear,UK 11,1,Blue,Mesh
+SKU-1147,Voltix,Electronics,,1,Beige,Silicone
+SKU-1148,Stridewell,Footwear,UK 8,1,White,Mesh
+SKU-1149,Tamarind Home,Kitchen,750 ml,2,Blue,Stainless Steel
+SKU-1150,Hearthware,Kitchen,500 ml,3,Black,Stainless Steel
+SKU-1151,Mavora,Apparel,XXL,3,Grey,Cotton
+SKU-1152,Aurelia,Apparel,S,1,Pink,Linen
+SKU-1153,Peakline,Footwear,UK 6,1,Black,Mesh
+SKU-1154,Copperleaf,Kitchen,350 ml,4,,Stainless Steel
+SKU-1155,Mavora,Apparel,XL,1,Red,Cotton
+SKU-1156,Aurelia,Apparel,S,1,Red,Linen
+SKU-1157,Aurelia,Apparel,L,1,Blue,Linen
+SKU-1158,Aurelia,Apparel,34W x 30L,1,Black,Denim
+SKU-1159,Zentro,Electronics,128 GB,1,Beige,
+SKU-1160,Zentro,Electronics,32 GB,1,Red,
+SKU-1161,Aurelia,Apparel,32W x 34L,1,Green,Denim
+SKU-1162,Kestrel,Apparel,M,1,Pink,Cotton
+SKU-1163,Stridewell,Footwear,UK 8,2,Navy,Leather
+SKU-1164,Zentro,Electronics,32 GB,4,Navy,
+SKU-1165,Kestrel,Apparel,L,1,Navy,Linen
+SKU-1166,Quillo,Apparel,XL,1,Black,Linen
+SKU-1167,Tamarind Home,Kitchen,500 ml,1,Beige,Ceramic
+SKU-1168,Mavora,Apparel,XXL,1,Navy,Cotton
+SKU-1169,Aurelia,Apparel,36W x 32L,6,Black,Denim
+SKU-1170,Quillo,Apparel,M,1,Blue,Linen
+SKU-1171,Brightloom,Apparel,M,1,Grey,Cotton
+SKU-1172,Aurelia,Apparel,28W x 32L,1,Beige,Denim
+SKU-1173,Hearthware,Kitchen,1000 ml,4,,Stainless Steel
+SKU-1174,Copperleaf,Kitchen,1000 ml,1,White,Stainless Steel
+SKU-1175,Peakline,Footwear,UK 11,1,Pink,Leather
+SKU-1176,Stridewell,Footwear,UK 8,1,Blue,Leather
+SKU-1177,Brightloom,Apparel,XXL,1,Green,Cotton
+SKU-1178,Peakline,Footwear,UK 6,2,Beige,Mesh
+SKU-1179,Dravik,Electronics,,6,Beige,Silicone
+SKU-1180,Copperleaf,Kitchen,1000 ml,1,Red,Glass
+SKU-1181,Aurelia,Apparel,28W x 30L,1,Blue,Denim
+SKU-1182,Kestrel,Apparel,M,1,Beige,Polyester
+SKU-1183,Mavora,Electronics,,4,Navy,Silicone
+SKU-1184,Brightloom,Apparel,S,1,White,Linen
+SKU-1185,Voltix,Electronics,,1,Pink,Plastic
+SKU-1186,Voltix,Electronics,,1,Navy,Silicone
+SKU-1187,Copperleaf,Kitchen,1000 ml,1,Pink,Stainless Steel
+SKU-1188,Stridewell,Footwear,UK 8,4,Blue,Leather
+SKU-1189,Aurelia,Apparel,L,1,Blue,Linen
+SKU-1190,Brightloom,Apparel,M,1,Grey,Linen
+SKU-1191,Copperleaf,Kitchen,350 ml,1,Grey,Glass
+SKU-1192,Hearthware,Kitchen,1000 ml,6,White,Glass
+SKU-1193,Voltix,Electronics,,4,Blue,Silicone
+SKU-1194,Mavora,Footwear,UK 11,1,Navy,Mesh
+SKU-1195,Zentro,Electronics,,1,White,Plastic
+SKU-1196,Stridewell,Footwear,UK 6,1,Red,Mesh
+SKU-1197,Quillo,Electronics,32 GB,1,Black,
+SKU-1198,Zentro,Electronics,128 GB,1,Green,
+SKU-1199,Aurelia,Apparel,M,6,Black,Polyester
+SKU-1200,Brightloom,Apparel,34W x 30L,4,Black,Denim
+SKU-1201,Hearthware,Kitchen,1000 ml,1,Blue,Glass
+SKU-1202,Hearthware,Kitchen,1000 ml,1,Black,Glass
+SKU-1203,Voltix,Electronics,,1,Red,Silicone
+SKU-1204,Stridewell,Footwear,UK 7,1,Grey,Mesh
+SKU-1205,Zentro,Electronics,128 GB,1,Black,
+SKU-1206,Aurelia,Apparel,XL,1,Navy,Linen
+SKU-1207,Brightloom,Apparel,M,3,Black,Polyester
+SKU-1208,Tamarind Home,Kitchen,350 ml,1,Blue,Stainless Steel
+SKU-1209,Voltix,Electronics,,6,,Silicone
+SKU-1210,Zentro,Electronics,64 GB,1,Pink,
+SKU-1211,Kestrel,Apparel,XL,4,Grey,Cotton
+SKU-1212,Peakline,Footwear,UK 9,1,,Mesh
+SKU-1213,Voltix,Electronics,64 GB,1,Green,
+SKU-1214,Copperleaf,Kitchen,750 ml,1,Green,Stainless Steel
+SKU-1215,Voltix,Electronics,,4,,Plastic
+SKU-1216,Voltix,Electronics,,1,White,Silicone
+SKU-1217,Stridewell,Footwear,UK 11,1,Black,Leather
+SKU-1218,Stridewell,Footwear,UK 6,1,Black,Leather
+SKU-1219,Zentro,Electronics,,4,Grey,Silicone
+SKU-1220,Brightloom,Apparel,XL,6,Grey,Cotton
+SKU-1221,Hearthware,Kitchen,750 ml,4,Navy,Glass
+SKU-1222,Stridewell,Footwear,UK 10,1,White,Mesh
+SKU-1223,Copperleaf,Kitchen,1000 ml,1,Green,Glass
+SKU-1224,Dravik,Footwear,UK 7,1,Black,Mesh
+SKU-1225,Brightloom,Apparel,S,1,Navy,Cotton
+SKU-1226,Aurelia,Apparel,XL,2,Red,Cotton
+SKU-1227,Peakline,Footwear,UK 8,1,Black,Mesh
+SKU-1228,Stridewell,Footwear,UK 7,1,Red,Leather
+SKU-1229,Voltix,Electronics,,1,Navy,Plastic
+SKU-1230,Peakline,Footwear,UK 8,1,Black,Mesh
+SKU-1231,Voltix,Electronics,128 GB,1,White,
+SKU-1232,Mavora,Electronics,,3,Beige,Plastic
+SKU-1233,Brightloom,Apparel,S,1,Blue,Cotton
+SKU-1234,Aurelia,Apparel,L,2,Blue,Polyester
+SKU-1235,Hearthware,Kitchen,500 ml,1,,Ceramic
+SKU-1236,Voltix,Electronics,,1,Grey,Plastic
+SKU-1237,Copperleaf,Kitchen,350 ml,1,Grey,Ceramic
+SKU-1238,Stridewell,Footwear,UK 7,1,Navy,Mesh
+SKU-1239,Copperleaf,Kitchen,1000 ml,4,Beige,Stainless Steel
+SKU-1240,Voltix,Electronics,,2,Grey,Silicone
+SKU-1241,Peakline,Footwear,UK 11,3,White,Mesh
+SKU-1242,Brightloom,Apparel,XL,1,Navy,Linen
+SKU-1243,Peakline,Footwear,UK 6,1,Blue,Mesh
+SKU-1244,Stridewell,Footwear,UK 9,1,Red,Leather
+SKU-1245,Aurelia,Apparel,L,1,Grey,Cotton
+SKU-1246,Aurelia,Apparel,L,1,Green,Linen
+SKU-1247,Stridewell,Footwear,UK 7,6,White,Mesh
+SKU-1248,Hearthware,Kitchen,500 ml,1,White,Stainless Steel
+SKU-1249,Aurelia,Apparel,S,1,Green,Polyester
+SKU-1250,Aurelia,Apparel,L,1,Navy,Cotton
+SKU-1251,Tamarind Home,Kitchen,500 ml,2,Black,Glass
+SKU-1252,Quillo,Kitchen,750 ml,6,Blue,Ceramic
+SKU-1253,Aurelia,Apparel,S,1,Black,Polyester
+SKU-1254,Tamarind Home,Kitchen,500 ml,1,Black,Glass
+SKU-1255,Peakline,Footwear,UK 8,1,White,Mesh
+SKU-1256,Brightloom,Apparel,28W x 32L,1,Red,Denim
+SKU-1257,Voltix,Electronics,,1,Blue,Plastic
+SKU-1258,Stridewell,Footwear,UK 11,3,,Leather
+SKU-1259,Zentro,Electronics,,3,Blue,Plastic
+SKU-1260,Copperleaf,Kitchen,1000 ml,1,Green,Glass
+SKU-1261,Dravik,Kitchen,1000 ml,1,Red,Glass
+SKU-1262,Voltix,Electronics,256 GB,2,Blue,
+SKU-1263,Tamarind Home,Kitchen,500 ml,1,Green,Glass
+SKU-1264,Peakline,Footwear,UK 7,6,White,Leather
+SKU-1265,Hearthware,Kitchen,350 ml,1,Blue,Ceramic
+SKU-1266,Copperleaf,Kitchen,750 ml,6,Navy,Stainless Steel
+SKU-1267,Stridewell,Footwear,UK 11,1,Blue,Mesh
+SKU-1268,Peakline,Footwear,UK 7,1,Beige,Mesh
+SKU-1269,Hearthware,Kitchen,350 ml,1,Grey,Stainless Steel
+SKU-1270,Voltix,Electronics,,1,Green,Plastic
+SKU-1271,Kestrel,Apparel,34W x 34L,1,Grey,Denim
+SKU-1272,Voltix,Electronics,32 GB,4,Pink,
+SKU-1273,Voltix,Electronics,,1,Red,Plastic
+SKU-1274,Kestrel,Apparel,34W x 30L,1,Navy,Denim
+SKU-1275,Peakline,Footwear,UK 10,1,,Mesh
+SKU-1276,Zentro,Electronics,,1,Blue,Silicone
+SKU-1277,Zentro,Electronics,,1,Black,Silicone
+SKU-1278,Stridewell,Footwear,UK 10,1,Beige,Mesh
+SKU-1279,Stridewell,Footwear,UK 9,4,Blue,Leather
+SKU-1280,Zentro,Electronics,128 GB,1,White,
+SKU-1281,Voltix,Electronics,64 GB,1,Red,
+SKU-1282,Copperleaf,Kitchen,500 ml,1,Beige,Stainless Steel
+SKU-1283,Zentro,Electronics,128 GB,1,Black,
+SKU-1284,Stridewell,Footwear,UK 7,1,Black,Leather
+SKU-1285,Stridewell,Footwear,UK 7,1,Grey,Mesh
+SKU-1286,Aurelia,Apparel,M,1,Navy,Cotton
+SKU-1287,Copperleaf,Kitchen,1000 ml,1,Beige,Ceramic
+SKU-1288,Peakline,Footwear,UK 8,1,Navy,Mesh
+SKU-1289,Tamarind Home,Kitchen,750 ml,1,Grey,Glass
+SKU-1290,Tamarind Home,Kitchen,500 ml,1,Red,Stainless Steel
+SKU-1291,Zentro,Electronics,128 GB,4,White,
+SKU-1292,Zentro,Electronics,128 GB,4,,
+SKU-1293,Zentro,Electronics,128 GB,1,Pink,
+SKU-1294,Stridewell,Footwear,UK 10,1,Navy,Mesh
+SKU-1295,Peakline,Footwear,UK 8,1,Navy,Mesh
+SKU-1296,Tamarind Home,Kitchen,750 ml,4,Pink,Glass
+SKU-1297,Kestrel,Apparel,36W x 34L,1,,Denim
+SKU-1298,Zentro,Electronics,,1,Blue,Plastic
+SKU-1299,Tamarind Home,Kitchen,1000 ml,1,Navy,Stainless Steel
